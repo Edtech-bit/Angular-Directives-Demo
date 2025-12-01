@@ -1,1 +1,37 @@
 /* You can add global styles to this file, and also import other style files */
+/* --- Global Navigation --- */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #2a9d8f;
+    padding: 12px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    margin: 0 20px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #1f7f6b;
+    color: #f1f1f1;
+}
+
+nav a.active {
+    background-color: #e76f51;
+    color: #fff;
+}
+
+/* --- Router Outlet / Main Content --- */
+router-outlet {
+    display: block;
+    margin: 30px auto;
+    max-width: 900px;
+}

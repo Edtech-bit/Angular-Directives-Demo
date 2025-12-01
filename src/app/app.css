@@ -1,0 +1,55 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f6fa; /* Light, clean background */
+    margin: 0;
+    padding: 0;
+    color: #2c3e50;
+}
+
+/* --- Navigation Bar --- */
+nav {
+    display: flex;
+    justify-content: center; /* Center the nav links */
+    background-color: #2a9d8f; /* Modern teal/navy color */
+    padding: 12px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    margin: 0 20px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: #1f7f6b; /* Slightly darker teal */
+    color: #f1f1f1;
+}
+
+/* Active link style (optional) */
+nav a.active {
+    background-color: #e76f51; /* Highlight the current page */
+    color: #fff;
+}
+
+/* --- Router Outlet / Main Content --- */
+router-outlet {
+    display: block;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+/* --- Optional Card Container for Pages --- */
+.page-card {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    margin-bottom: 25px;
+}
